@@ -1,70 +1,255 @@
-# Getting Started with Create React App
+# Delicious Bites 🍔
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## CSCI426 – Web Programming – Phase 2
 
-## Available Scripts
+**Student:** Ali Skaff  
+**Student ID:** 12030452  
+**University:** Lebanese International University (LIU)  
+**Semester:** Fall 2026–2027
 
-In the project directory, you can run:
+## Project Description
 
-### `npm start`
+Delicious Bites is a full-stack restaurant ordering website.
+Customers can browse food items, manage their shopping cart,
+create accounts, place orders and track their current orders.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Administrators can manage food items and update customer
+order statuses through a dedicated dashboard.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Live Website
 
-### `npm test`
+https://12030452-create.github.io/delicious-bites-phase2/
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Backend API
 
-### `npm run build`
+https://delicious-bites-phase2-production.up.railway.app/api/foods
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Technologies Used
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Frontend
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- React.js
+- React Router
+- Context API
+- JavaScript
+- HTML and CSS
+- Fetch API
 
-### `npm run eject`
+### Backend
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- Node.js
+- Express.js
+- MySQL2
+- JWT (JSON Web Token)
+- Bcrypt.js
+- Multer
+- Dotenv
+- CORS
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Database and Hosting
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- MySQL
+- XAMPP (Local Development)
+- Railway (Backend and Database)
+- GitHub Pages (Frontend)
+- Git and GitHub
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Features
 
-## Learn More
+### Guest
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- Browse the homepage
+- View the restaurant menu
+- Add food items to the cart
+- Register and log in
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Customer
 
-### Code Splitting
+- Manage shopping cart quantities
+- Remove cart items
+- Proceed to checkout
+- Place food orders
+- Track current orders
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Administrator
 
-### Analyzing the Bundle Size
+- Access the admin dashboard
+- Add new food items
+- View food items
+- Update food information
+- Delete food items
+- Upload food images
+- View customer orders
+- Update order statuses
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## Database Structure
 
-### Making a Progressive Web App
+The database contains four related tables.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+| Table | Description |
+|-------|-------------|
+| users | Stores account information and user roles |
+| foods | Stores menu items, prices and images |
+| orders | Stores customer orders and delivery information |
+| order_items | Stores food items belonging to each order |
 
-### Advanced Configuration
+### Relationships
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- One user can have multiple orders.
+- One order can contain multiple order items.
+- One food item can appear in multiple order items.
 
-### Deployment
+## API Endpoints
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | /api/foods | Retrieve food items |
+| POST | /api/foods | Add a food item |
+| PUT | /api/foods/:id | Update a food item |
+| DELETE | /api/foods/:id | Delete a food item |
+| POST | /api/signup | Register a user |
+| POST | /api/login | Authenticate a user |
+| POST | /api/orders | Place an order |
+| GET | /api/my-orders | Retrieve customer orders |
 
-### `npm run build` fails to minify
+## Authentication and Authorization
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Password hashing using Bcrypt.
+- Authentication using JWT.
+- Role-based access control.
+- Protected frontend routes.
+- Backend authorization middleware.
+- Parameterized SQL queries.
+- Environment variables for database credentials.
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+    git clone https://github.com/12030452-create/delicious-bites-phase2.git
+    cd delicious-bites-phase2
+
+### 2. Install frontend dependencies
+
+    npm install
+
+### 3. Install backend dependencies
+
+    cd backend
+    npm install
+
+### 4. Configure the database
+
+Start MySQL using XAMPP.
+
+Create a database named delicious_bites.
+
+Import the following file using phpMyAdmin:
+
+    database/delicious_bites.sql
+
+### 5. Configure environment variables
+
+Create a .env file inside the backend folder.
+
+    DB_HOST=localhost
+    DB_USER=root
+    DB_PASSWORD=
+    DB_NAME=delicious_bites
+    DB_PORT=3306
+    PORT=5000
+    JWT_SECRET=replace_with_a_random_secret
+
+Generate a unique JWT secret before starting the server.
+
+### 6. Start the backend
+
+Inside the backend directory:
+
+    npm start
+
+The backend runs at http://localhost:5000
+
+### 7. Start the frontend
+
+Open another terminal in the main project directory.
+
+    npm start
+
+The frontend runs at http://localhost:3000
+
+The deployed frontend uses the Railway backend.
+For fully local development, replace the Railway backend
+URL in the React source files with http://localhost:5000.
+
+## Project Structure
+
+    delicious-bites-phase2/
+    ├── backend/
+    │   ├── auth.js
+    │   ├── db.js
+    │   ├── server.js
+    │   └── package.json
+    ├── database/
+    │   └── delicious_bites.sql
+    ├── public/
+    │   └── images/
+    ├── src/
+    │   ├── components/
+    │   ├── context/
+    │   ├── pages/
+    │   ├── App.js
+    │   └── index.js
+    ├── package.json
+    └── README.md
+
+## Future Improvements
+
+- Online payment integration
+- Customer reviews and ratings
+- Food search and filtering
+- Customer loyalty points
+- Real-time order notifications
+
+## Author
+
+Ali Skaff
+
+Lebanese International University
+
+CSCI426 – Phase 2
+
+## Application Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Food Menu
+![Food Menu](screenshots/menu.png)
+
+### Sign Up
+![Sign Up](screenshots/signup.png)
+
+### Login
+![Login](screenshots/login.png)
+
+### Shopping Cart
+![Shopping Cart](screenshots/cart.png)
+
+### Checkout
+![Checkout](screenshots/checkout.png)
+
+### Customer Dashboard
+![Customer Dashboard](screenshots/customerdashboard.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admindashboard.png)
+
+### Admin Order Management
+![Order Management](screenshots/admindashboard2.png)
+
+### Add New Food
+![Add Food](screenshots/admindashboard3.png)
+
+### Edit and Delete Food
+![Menu Management](screenshots/admindashboard4.png)
