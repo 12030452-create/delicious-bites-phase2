@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/delicious-bites-phase2/static/css/main.21f64f3e.css",
+    "main.js": "/delicious-bites-phase2/static/js/main.f7933fbc.js",
+    "static/js/453.7caba36e.chunk.js": "/delicious-bites-phase2/static/js/453.7caba36e.chunk.js",
+    "index.html": "/delicious-bites-phase2/index.html",
+    "main.21f64f3e.css.map": "/delicious-bites-phase2/static/css/main.21f64f3e.css.map",
+    "main.f7933fbc.js.map": "/delicious-bites-phase2/static/js/main.f7933fbc.js.map",
+    "453.7caba36e.chunk.js.map": "/delicious-bites-phase2/static/js/453.7caba36e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.21f64f3e.css",
+    "static/js/main.f7933fbc.js"
+  ]
+}
