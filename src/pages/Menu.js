@@ -1,8 +1,8 @@
 import { useState, useEffect } from "react"; // 🔴 Import React Hooks
 import { useCart } from "../context/CartContext"; // 🔴 Import shared shopping cart context
 
-const API = "http://localhost:5000/api"; // 🔴 Backend API address
-const SERVER = "http://localhost:5000"; // Backend server address for images
+const API = "https://delicious-bites-phase2-production.up.railway.app/api"; // 🔴 Backend API address
+const SERVER = "https://delicious-bites-phase2-production.up.railway.app"; // Backend server address for images
 
 // ==========================================
 // FOOD IMAGE FUNCTION

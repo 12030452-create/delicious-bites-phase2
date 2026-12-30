@@ -36,7 +36,7 @@ function Login() { // Create Login component
 
       const response = await fetch( // 🔴 Send HTTP request to Express backend
 
-        "http://localhost:5000/api/login", // 🔴 Login API endpoint
+        "https://delicious-bites-phase2-production.up.railway.app/api/login", // 🔴 Login API endpoint
 
         {
 

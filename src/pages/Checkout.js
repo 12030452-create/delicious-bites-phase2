@@ -59,7 +59,7 @@ function Checkout() { // Create Checkout component
 
       const response = await fetch( // 🔴 Send HTTP request to backend
 
-        "http://localhost:5000/api/orders", // 🔴 Order creation API
+        "https://delicious-bites-phase2-production.up.railway.app/api/orders", // 🔴 Order creation API
 
         {
 

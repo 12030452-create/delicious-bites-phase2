@@ -1,8 +1,8 @@
 import { useState, useEffect, useCallback } from "react"; // 🔴 Import React Hooks
 import { useNavigate } from "react-router-dom"; // Import navigation hook
 
-const API = "http://localhost:5000/api"; // 🔴 Backend API
-const SERVER = "http://localhost:5000"; // Image server
+const API = "https://delicious-bites-phase2-production.up.railway.app/api"; // 🔴 Backend API
+const SERVER = "https://delicious-bites-phase2-production.up.railway.app"; // Image server
 
 const nextStatus = { // Define available order transitions
 

@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom"; // 🔴 Import React Router components
+import { HashRouter, Routes, Route, Navigate } from "react-router-dom"; // 🔴 Import React Router components
 
 import { CartProvider } from "./context/CartContext"; // 🔴 Import shared shopping cart provider
 
@@ -59,7 +59,7 @@ function App() { // Create main application component
 
   return ( // Return JSX interface
 
-    <BrowserRouter> {/* 🔴 Enable React Router navigation */}
+    <HashRouter> {/* 🔴 Enable React Router navigation */}
 
       <CartProvider> {/* 🔴 Share shopping cart data across components */}
 
@@ -132,7 +132,7 @@ function App() { // Create main application component
 
       </CartProvider>
 
-    </BrowserRouter>
+    </HashRouter>
 
   );
 

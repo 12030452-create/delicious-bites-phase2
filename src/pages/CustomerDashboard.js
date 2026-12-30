@@ -17,7 +17,7 @@ function CustomerDashboard() { // Customer dashboard component
     try {
 
       const response = await fetch(
-        "http://localhost:5000/api/my-orders", // 🔴 GET customer orders API
+        "https://delicious-bites-phase2-production.up.railway.app/api/my-orders", // 🔴 GET customer orders API
         {
           headers: {
             Authorization: `Bearer ${localStorage.getItem("token")}` // 🔴 Send JWT

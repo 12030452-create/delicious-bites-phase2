@@ -55,7 +55,7 @@ function Signup() { // Create Signup component
 
       const response = await fetch( // 🔴 Send HTTP request to Express backend
 
-        "http://localhost:5000/api/signup", // 🔴 Registration API endpoint
+        "https://delicious-bites-phase2-production.up.railway.app/api/signup", // 🔴 Registration API endpoint
 
         {
 
